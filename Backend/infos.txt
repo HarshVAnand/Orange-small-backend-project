@@ -1,0 +1,26 @@
+/* 
+this is the schema of our data
+
+post = {
+image: string, 
+caption: string
+
+}
+
+user = {
+name: string, 
+email: string, 
+password: string, 
+post: [post1, post2, post3]
+}
+
+*/
+
+same type ka data ek collection mei store hota hai and different types of data are stored in different collections
+///////////////////
+
+app.use(express.json());  //this middleware is only useful when data is in raw form 
+// for the 'form-data' format i.e., image and texts we use "multer" as middleware
+
+
+
